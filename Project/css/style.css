@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Press+Start+2P&family=Saira:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;  
+}
+/*global header and nav*/
+nav{
+    display: flex;
+    height: 60px;
+    justify-content: space-between;
+    background-color: #0a0a0a;
+    align-items: center;
+}
+nav > a{
+    font-family: 'Michroma', sans-serif;
+    color: #00ff00;
+    margin-left: 20px;
+    text-decoration: none;
+}
+nav ul{
+    
+    display: flex;
+    list-style: none;
+    margin-right: 20px;
+    
+}
+nav ul li{
+    margin: 0 10px;
+    color:#00ff00;
+}
+nav ul li a{
+    font-family: 'Montserrat', sans-serif;
+    text-decoration: none;
+    color:#00ff00;
+}
+#menu-toggle{
+    display: none;
+}
+@media screen and (max-width: 768px) {
+    #menu-toggle {
+        display: block;
+        background: none;
+        margin-right: 20px;
+        border: none;
+        color: #00ff00;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        padding: 15px;
+        margin: 0;
+        background-color: #0a0a0a;
+    }
+
+    nav ul.active {
+        display: flex;
+        flex-direction: column;
+    }
+}
+/*global footer*/
+footer{
+    background-color: #0a0a0a;
+    color: #00ff00;
+    text-align: center;
+    padding: 10px 0;
+}
+footer p{
+    font-family: 'Montserrat', sans-serif;
+    color: #00ff00;
+}
+/*global body and text*/
+body{
+    /*turned body into flex so the footer stays at the bottom*/
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #000000;
+    background-color: #000000;
+}
+main{
+    flex: 1;
+    padding: 20px;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: 'Michroma', sans-serif;
+    color: #00ff00;
+}
+p{
+    font-size: 18px;
+    font-family: 'Montserrat', sans-serif;
+    color: #ffffff;
+}
+a{
+    font-size: 18px;
+    font-family: 'Michroma', sans-serif;
+    color: #ffffff;
+}
